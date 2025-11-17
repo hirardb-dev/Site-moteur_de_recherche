@@ -1,0 +1,19 @@
+body {
+    background-color: #4caf50;
+}
+
+table {
+    background-color: #ffcccc;
+    border-collapse: collapse;
+    width: 80%;
+    margin: 0 auto;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #ff9999;
+}

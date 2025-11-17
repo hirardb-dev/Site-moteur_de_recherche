@@ -1,0 +1,43 @@
+.profile{
+    font-size: 25px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    position: fixed;
+    top: 0px;
+    right: 70px;
+    border-style: none;
+    background-color: rgb(168, 168, 168);
+    height: 50px;
+    width: 150px;
+    text-align: center;
+
+}
+.debut{
+    font-size: 15px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    position: fixed;
+    top: 50px;
+    right: 70px;
+    border-style: none;
+    background-color: rgb(168, 168, 168);
+    height: 20px;
+    width: 120px;
+    text-align: center;
+    padding: 1em;
+}
+.tournée{
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    position: fixed;
+    top: 0px;
+    left: 70px;
+    border-style: none;
+    background-color: rgb(40, 58, 163);
+    height: 70px;
+    width: 200px;
+    text-align: center;
+    padding: 1em;
+
+}

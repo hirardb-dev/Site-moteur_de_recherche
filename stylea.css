@@ -1,0 +1,32 @@
+fieldset{
+    width: 400px;
+    padding: 1em;
+    border: 1px solid #ccc;
+    border-radius: 1em;
+    height: 100hv;
+    background-color: white;
+}
+fieldset img{
+    margin: 0 auto;
+    width: 100px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 50%;
+}
+fieldset p{
+    margin: 0 auto;
+    width: 400px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+body{
+    text-align: center;
+    display: flex;
+    justify-content: center; /* Centre horizontalement */
+    align-items: center; /* Centre verticalement */
+    height: 100vh; /* Prend toute la hauteur de l'écran */
+    margin: 0;
+    background-color: #4caf50;
+}

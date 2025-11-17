@@ -1,0 +1,31 @@
+table{
+    border-collapse: collapse;
+    border: 2px solid rgb(100, 99, 99);
+    font-family: sans-serif;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    justify-content: center; /* Centre horizontalement */
+    align-items: center; /* Centre verticalement */
+    margin: 0 auto;
+    
+}
+thead,tfoot{
+    background-color: rgb(228 240 245);
+}
+th,td{
+    border: 1px solid rgb(160 160 160);
+    padding: 8px 10px;
+    text-align: center;
+}
+td:last-of-type {
+    text-align: center;
+}
+body{
+    text-align: center;
+    display: flex;
+    justify-content: center; /* Centre horizontalement */
+    align-items: center; /* Centre verticalement */
+    height: 100vh; /* Prend toute la hauteur de l'écran */
+    margin: 0;
+    background-color: #4caf50;
+}
